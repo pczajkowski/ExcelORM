@@ -4,7 +4,7 @@
         <TargetFramework>net10.0</TargetFramework>
         <ImplicitUsings>enable</ImplicitUsings>
         <Nullable>enable</Nullable>
-        <Version>3.2.0</Version>
+        <Version>3.2.1</Version>
         <PackageProjectUrl>https://git.liox.eu/pczajkowski/ExcelORM</PackageProjectUrl>
         <RepositoryUrl>https://github.com/pczajkowski/ExcelORM</RepositoryUrl>
         <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
@@ -14,7 +14,7 @@
 	<Authors>Piotr Czajkowski</Authors>
 	<Description>Simple library to read/write C# objects from/to Excel files. </Description>
 	<RepositoryType>GitHub</RepositoryType>
-	<PackageReleaseNotes>Using .NET 10. Added FallbackToPropertyName and a workaround for reading strings starting with single quote.</PackageReleaseNotes>
+	<PackageReleaseNotes>Back to InvariantCultureIgnoreCase for column mapping.</PackageReleaseNotes>
     </PropertyGroup>
 
     <ItemGroup>
