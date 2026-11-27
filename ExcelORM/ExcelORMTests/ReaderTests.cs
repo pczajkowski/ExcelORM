@@ -225,4 +225,22 @@ public class ReaderTests
         var results = reader.Read<Test>().ToArray();
         Assert.Equal("'Test", results[0].Name);
     }
+    
+    [Fact]
+    public void ReadButColumnNameWithBOM()
+    {
+        using var workbook = new XLWorkbook();
+        var worksheet = workbook.Worksheets.Add("Sheet1");
+        
+        worksheet.Cell(1, 1).Value = $"\uFEFF{nameof(Test.Name)}";
+        worksheet.Cell(2, 1).Value = "Test";
+
+        var reader = new ExcelReader(workbook)
+        {
+            FallbackToPropertyName = true
+        };
+        
+        var results = reader.Read<Test>().ToArray();
+        Assert.Equal("Test", results[0].Name);
+    }
 }
