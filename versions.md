@@ -12,3 +12,4 @@
 | 3.0.0 | Ability to start writing from given row. Trying to handle dates saved as text without throwing.|
 | 3.1.0 | Added static ReadData methods for quick access.|
 | 3.2.0 | Using .NET 10. Added FallbackToPropertyName and a workaround for reading strings starting with single quote.|
+| 3.2.1 | Back to InvariantCultureIgnoreCase for column mapping.|
